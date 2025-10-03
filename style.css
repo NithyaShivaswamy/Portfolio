@@ -1,0 +1,116 @@
+body{
+    background-color: rgb(145, 221, 145);
+    text-align: center;
+    justify-content: center;
+    font-family: sans-serif 'Times New Roman', Times, serif;
+
+}
+
+
+.About {
+    text-align: center;
+    margin-bottom: 100px;
+    color: rgb(6, 36, 6);
+    font-family: fantasy;
+}
+
+img {
+    margin-bottom: 100px;
+    border-radius: 50%;
+    width: 20%;
+    
+}
+
+.Education {
+    display: inline-block;
+    text-align: center;
+    color: rgb(6, 36, 6);
+    font-family: fantasy;
+    margin-bottom: 100px;
+    background-color: green;
+    width: 50%;
+    border-radius: 10px;
+    
+}
+
+.Education > h1 {
+    background-color: rgb(149, 178, 31);
+}
+
+.Education:hover {
+    cursor: pointer;
+    color: rgb(177, 195, 150);
+    
+}
+
+.Work {
+    display: inline-block;
+    text-align: center;
+    color: rgb(6, 36, 6);
+    font-family: fantasy;
+    
+    margin-bottom: 100px;
+    background-color: green;
+    width: 50%;
+    border-radius: 10px;
+}
+
+.Work > h1 {
+     background-color: rgb(149, 178, 31);
+}
+
+.Work:hover {
+    cursor: pointer;
+    color: rgb(177, 195, 150);
+    
+}
+
+.Skill {
+    display: inline-block;
+    text-align: center;
+    color: rgb(6, 36, 6);
+    font-family: fantasy;
+    margin-bottom: 100px;
+    background-color: green;
+    width: 50%;
+    border-radius: 10px;
+}
+
+.Skill > h1 {
+     background-color: rgb(149, 178, 31);
+}
+
+.Skill:hover {
+    cursor: pointer;
+    color: rgb(177, 195, 150);
+    
+}
+
+.Contact {
+    text-align: center;
+    color: rgb(6, 36, 6);
+    font-family: fantasy;
+    margin-bottom: 100px;
+    
+}
+
+
+
+.footer{
+    border-style: groove;
+    color: rgb(6, 36, 6);
+    font-family: fantasy;
+    background-color: antiquewhite;
+    word-spacing: 30px;
+   
+    
+}
+
+@media  screen and (max-width: 650px) {
+    .colomn {
+        width: 100%;
+        display: block;
+    }
+}
+    
+
